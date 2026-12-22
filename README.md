@@ -2,6 +2,8 @@
 
 **[Download the editable Excel worksheet](https://raw.githubusercontent.com/gard-ops/grant-needs-worksheet/main/worksheet.xlsx)** · [Denver data](denver.csv) · [Boulder data](boulder.csv)
 
+**New: [five-minute afterschool exercise](examples/sioux-city-afterschool/README.md).** One county rate, three Sioux City schools: would you plan the same pickup service at each?
+
 Suppose you're planning free evening classes near **2401 Welton Street in Denver**. A funder asks whether transportation could be a barrier. The county figure is **10.3%** of households without a vehicle. Look within a mile of the site and the estimate is **22.5%**. What should you put in the proposal?
 
 | Households without a vehicle | Within 1 mile | Within 3 miles | County | Colorado |
