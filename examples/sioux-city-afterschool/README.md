@@ -1,6 +1,6 @@
 # Five-minute exercise: one county rate, three afterschool sites
 
-**[Download the filled workbook](https://raw.githubusercontent.com/gard-ops/grant-needs-worksheet/main/examples/sioux-city-afterschool/sioux-city-access.xlsx)** · [Blank worksheet](../../worksheet.xlsx) · [Method](../../README.md#check-the-calculation)
+**[Download the filled workbook](https://raw.githubusercontent.com/gard-ops/grant-needs-worksheet/main/examples/sioux-city-afterschool/sioux-city-access.xlsx)** · [Blank worksheet](../../worksheet.xlsx) · [Method](../../worksheet.md#check-the-calculation)
 
 You are writing the transportation part of a 21st Century Community Learning Centers needs section. The program runs at three public elementary schools in Sioux City, Iowa. The county figure is easy to find: **6.1% of Woodbury County households have no vehicle** (±0.9 points).
 
@@ -31,11 +31,11 @@ Decide before you look at the table.
 ## Try it on your own site
 
 1. Pick one public program address. Don't use student records or a private address.
-2. Open the [blank worksheet](../../worksheet.xlsx). On the *Your area* tab, enter county and two boundaries (for example 1 and 3 miles) from [data.census.gov](https://data.census.gov/) or your own source. B25044: (line 003 + line 010) / line 001.
+2. Open the [blank worksheet](../../worksheet.xlsx). On the *Your area* tab, enter county and two boundaries (for example 1 and 3 miles) from the [needs table page](https://gard-ops.github.io/grant-needs-worksheet/), [data.census.gov](https://data.census.gov/) or your own source. B25044: (line 003 + line 010) / line 001.
 3. Check whether either boundary crosses a county or state line, and whether the funder defines the area.
 4. Write one sentence that gives the estimate, its margin and what you will ask families.
 
-Spot a mistake, or a section where this didn't fit your application? [Open an issue](https://github.com/gard-ops/grant-needs-worksheet/issues). To have a table made for a public program address, see [the main page](../../README.md#use-it-for-your-nonprofit).
+Spot a mistake, or a section where this didn't fit your application? [Open an issue](https://github.com/gard-ops/grant-needs-worksheet/issues). To get a table for your own address, use [the needs table page](https://gard-ops.github.io/grant-needs-worksheet/).
 
 ## Sources and limits
 
