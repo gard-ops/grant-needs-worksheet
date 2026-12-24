@@ -1,6 +1,6 @@
 # Census needs table for one address
 
-**[Open the page](https://gard-ops.github.io/grant-needs-worksheet/)**, type the street address of a program site, and get poverty, insurance, vehicle and language figures for the people living within 1 and 3 miles (or any whole number of miles up to 30). Each figure has its margin of error and sits next to the county and state. The page also writes a sentence and a source line you can paste into a grant proposal. Free, no sign-in.
+**[Open the page](https://gard-ops.github.io/grant-needs-worksheet/?via=github)**, type the street address of a program site, and get poverty, insurance, vehicle and language figures for the people living within 1 and 3 miles (or any whole number of miles up to 30). Each figure has its margin of error and sits next to the county and state. The page also writes a sentence and a source line you can paste into a grant proposal. Free, no sign-in.
 
 Also here:
 
