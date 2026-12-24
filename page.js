@@ -11,6 +11,18 @@ const el = (tag, text, attrs = {}) => {
 const note = (id, text) => { $(id).textContent = text; $(id).hidden = !text; };
 function status(text, bad = false) { $('status').textContent = text; $('status').className = bad ? 'bad' : ''; }
 
+// Totals only. GitHub, which hosts this page, adds one to a public download count for each of these small files
+// requested (the "counts" release). The address isn't in the request. A link from a list can carry ?via=its-name.
+// Crawlers and our own automated checks aren't counted.
+function count(name) {
+  if (location.hostname !== 'gard-ops.github.io' || navigator.webdriver || /bot|crawl|spider|preview/i.test(navigator.userAgent)) return;
+  fetch(`https://github.com/gard-ops/grant-needs-worksheet/releases/download/counts/${name}.txt`,
+    { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }).catch(() => {});
+}
+count('visit');
+const via = new URLSearchParams(location.search).get('via');
+if (/^[a-z-]{1,24}$/.test(via ?? '')) count(`from-${via}`);
+
 const zip = address => address.match(/\b(\d{5})(-\d{4})?\s*$/)?.[1] ?? '';
 
 function coordinates() {
@@ -64,6 +76,7 @@ async function make() {
     history.replaceState(null, '', shown.hash);
     render(at);
     status('');
+    count('table');
   } catch (e) {
     if (mine !== run) return;
     if (!(e instanceof Told)) console.error(e);
