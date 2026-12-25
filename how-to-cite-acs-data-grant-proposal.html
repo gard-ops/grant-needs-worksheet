@@ -21,7 +21,8 @@ a { color: var(--act); }
 .btn { display: inline-block; padding: .6rem 1.05rem; border-radius: 6px; background: var(--act); color: #fff; font-weight: 600; text-decoration: none; margin-top: .4rem; }
 .btn:hover { opacity: .92; }
 .fine { color: var(--soft); font-size: .9375rem; }
-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: .8rem 0; }
+.table-wrap { overflow-x: auto; margin: .8rem 0; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: 0; }
 th, td { text-align: left; padding: .5rem .4rem; border-bottom: 1px solid var(--line); vertical-align: top; font-weight: 400; }
 thead th { font-weight: 600; font-size: .9375rem; vertical-align: bottom; }
 .paste { border: 1px solid var(--line); border-radius: 8px; padding: 1rem; margin: .8rem 0; }
@@ -70,7 +71,7 @@ footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem;
 </div>
 
 <h2>Common block-group ACS tables for grant needs statements</h2>
-<table>
+<div class="table-wrap"><table>
   <thead>
     <tr>
       <th>Topic</th>
@@ -87,7 +88,7 @@ footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem;
     <tr><td>Households with no vehicle</td><td><code>B25044</code></td><td>Occupied housing units (line 001; sum lines 003 and 010)</td></tr>
     <tr><td>Limited-English households</td><td><code>C16002</code></td><td>Total households (line 001; sum lines 004, 007, 010, 013)</td></tr>
   </tbody>
-</table>
+</table></div>
 
 <h2>How to read a 90% margin of error in a proposal</h2>
 <ul>

@@ -21,7 +21,8 @@ a { color: var(--act); }
 .btn { display: inline-block; padding: .6rem 1.05rem; border-radius: 6px; background: var(--act); color: #fff; font-weight: 600; text-decoration: none; margin-top: .4rem; }
 .btn:hover { opacity: .92; }
 .fine { color: var(--soft); font-size: .9375rem; }
-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: .8rem 0; }
+.table-wrap { overflow-x: auto; margin: .8rem 0; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: 0; }
 th, td { text-align: right; padding: .5rem .4rem; border-bottom: 1px solid var(--line); vertical-align: top; font-weight: 400; }
 thead th { font-weight: 600; font-size: .9375rem; vertical-align: bottom; }
 th:first-child { text-align: left; }
@@ -56,7 +57,7 @@ footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem;
 <h2>Example: 27 vs. 75 overlapping block groups in Sioux City, IA</h2>
 <p>Around <strong>2002 Nebraska St, Sioux City, IA 51104</strong> (home block group <code>191930010002</code>, Woodbury County—a public elementary school location used as an example only), 27 block groups overlap a 1-mile circle and 75 overlap a 3-mile circle:</p>
 
-<table>
+<div class="table-wrap"><table>
   <thead>
     <tr>
       <th>Measure (2020–2024 ACS)</th>
@@ -75,7 +76,7 @@ footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem;
     <tr><th>Households with no vehicle</th><td>11.2%<span>±3.9</span></td><td>7.7%<span>±1.5</span></td><td>6.1%</td><td>5.4%</td></tr>
     <tr><th>Limited English speaking households</th><td>13.9%<span>±4.1</span></td><td>10.0%<span>±1.9</span></td><td>5.5%</td><td>2.0%</td></tr>
   </tbody>
-</table>
+</table></div>
 <p class="fine">± is the approximate 90% margin of error. The 3-mile circle crosses into Dakota County, NE and Union County, SD; county and state columns are published benchmarks for Woodbury County and Iowa.</p>
 
 <h2>What happens under the hood (all public Census data)</h2>

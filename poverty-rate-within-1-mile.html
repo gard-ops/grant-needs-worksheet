@@ -21,7 +21,8 @@ a { color: var(--act); }
 .btn { display: inline-block; padding: .6rem 1.05rem; border-radius: 6px; background: var(--act); color: #fff; font-weight: 600; text-decoration: none; margin-top: .4rem; }
 .btn:hover { opacity: .92; }
 .fine { color: var(--soft); font-size: .9375rem; }
-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: .8rem 0; }
+.table-wrap { overflow-x: auto; margin: .8rem 0; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: 0; }
 th, td { text-align: right; padding: .5rem .4rem; border-bottom: 1px solid var(--line); vertical-align: top; font-weight: 400; }
 thead th { font-weight: 600; font-size: .9375rem; vertical-align: bottom; }
 th:first-child { text-align: left; }
@@ -51,7 +52,7 @@ footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem;
 <h2>Two worked examples: why 1 mile can look very different from the county</h2>
 <p>Both examples below use public library addresses—not clients or sponsors—calculated from 2020–2024 American Community Survey 5-year block-group estimates (Table C17002). Both rows are useful for grant proposals: below 100% of the federal poverty line, and below 200% (often used for food, health, and youth programs).</p>
 
-<table>
+<div class="table-wrap"><table>
   <thead>
     <tr>
       <th>Site and measure</th>
@@ -91,7 +92,7 @@ footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem;
       <td>22.0%</td>
     </tr>
   </tbody>
-</table>
+</table></div>
 <p class="fine">± is the approximate 90% margin of error in percentage points. Counties: Jackson County, MO (Kansas City) and Denver County, CO (Denver). Each 3-mile circle crosses a boundary: Kansas City’s includes part of Wyandotte County, KS, and Denver’s includes part of Adams County, CO.</p>
 
 <ul>
