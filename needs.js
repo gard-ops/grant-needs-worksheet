@@ -301,7 +301,7 @@ function source(r, tables, universe) {
   const circles = r.radii.length > 1 ? `${r.radii.join('- and ')}-mile straight-line circles` : `a ${r.radii[0]}-mile straight-line circle`;
   return `Source: U.S. Census Bureau, American Community Survey 2020–2024 5-year estimates, table${tables.length > 1 ? 's' : ''} ${tables.join(', ')}` +
     `${universe ? ` (${universe})` : ''}. Block groups weighted by area within ${circles}; county and state are published totals. ` +
-    `Calculated with Gard Mjollmile’s grant needs table, gard-ops.github.io/grant-needs-worksheet.`;
+    `Calculated with Gard Mjollmile’s grant needs table, gt-bots.github.io/grant-needs-worksheet.`;
 }
 
 function boundaryNote(r) {

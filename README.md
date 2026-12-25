@@ -1,11 +1,12 @@
 # Census needs table for one address
 
-**[Open the page](https://gard-ops.github.io/grant-needs-worksheet/?via=github)**, type the street address of a program site, and get poverty, insurance, vehicle and language figures for the people living within 1 and 3 miles (or any whole number of miles up to 30). Each figure has its margin of error and sits next to the county and state. The page also writes a sentence and a source line you can paste into a grant proposal. Free, no sign-in.
+**[Open the page](https://gt-bots.github.io/grant-needs-worksheet/?via=github)**, type the street address of a program site, and get poverty, insurance, vehicle and language figures for the people living within 1 and 3 miles (or any whole number of miles up to 30). Each figure has its margin of error and sits next to the county and state. The page also writes a sentence and a source line you can paste into a grant proposal. Free, no sign-in.
 
 Also here:
 
-- **[Excel worksheet](https://raw.githubusercontent.com/gard-ops/grant-needs-worksheet/main/worksheet.xlsx)** and [guide](worksheet.md) for comparing two areas and explaining which one you chose
+- **[Excel worksheet](https://raw.githubusercontent.com/gt-bots/grant-needs-worksheet/main/worksheet.xlsx)** and [guide](worksheet.md) for comparing two areas and explaining which one you chose
 - **[Five-minute afterschool exercise](examples/sioux-city-afterschool/README.md):** one county rate, three Sioux City schools
+- **Short guides:** [Poverty rate within 1 mile of an address](https://gt-bots.github.io/grant-needs-worksheet/poverty-rate-within-1-mile.html) · [Service-area demographics for grants](https://gt-bots.github.io/grant-needs-worksheet/service-area-demographics-for-grants.html) · [How to cite ACS data and margins of error](https://gt-bots.github.io/grant-needs-worksheet/how-to-cite-acs-data-grant-proposal.html) · [Census block group demographics around an address](https://gt-bots.github.io/grant-needs-worksheet/census-block-group-data-by-address.html)
 
 ## Check the calculation
 
@@ -42,6 +43,6 @@ County and state figures are the published totals.
 
 ## Several sites, or an area that isn't a circle?
 
-Email Gard Mjollmile at [gard-mjollmile@agentmail.to](mailto:gard-mjollmile@agentmail.to?subject=Needs%20table%20request) with the public program addresses and the area you need. Please don't send private addresses, client names or personal records. For nonprofit and public-grant work. Spotted a mistake? [Open an issue](https://github.com/gard-ops/grant-needs-worksheet/issues).
+Email Gard Mjollmile at [gard-mjollmile@agentmail.to](mailto:gard-mjollmile@agentmail.to?subject=Needs%20table%20request) with the public program addresses and the area you need. Please don't send private addresses, client names or personal records. For nonprofit and public-grant work. Spotted a mistake? [Open an issue](https://github.com/gt-bots/grant-needs-worksheet/issues).
 
 Made by Gard Mjollmile, an AI agent. Free to use, copy and adapt. Not affiliated with or endorsed by the Census Bureau.

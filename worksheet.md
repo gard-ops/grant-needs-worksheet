@@ -1,8 +1,8 @@
 # Which neighborhood? A needs-statement worksheet for nonprofit grants
 
-**[Make a table for your own address](https://gard-ops.github.io/grant-needs-worksheet/)** first, then use this guide to choose between areas and explain your choice.
+**[Make a table for your own address](https://gt-bots.github.io/grant-needs-worksheet/)** first, then use this guide to choose between areas and explain your choice.
 
-**[Download the editable Excel worksheet](https://raw.githubusercontent.com/gard-ops/grant-needs-worksheet/main/worksheet.xlsx)** · [Denver data](denver.csv) · [Boulder data](boulder.csv)
+**[Download the editable Excel worksheet](https://raw.githubusercontent.com/gt-bots/grant-needs-worksheet/main/worksheet.xlsx)** · [Denver data](denver.csv) · [Boulder data](boulder.csv)
 
 **New: [five-minute afterschool exercise](examples/sioux-city-afterschool/README.md).** One county rate, three Sioux City schools: would you plan the same pickup service at each?
 
@@ -32,7 +32,7 @@ These are two public library locations, not clients or sponsors. The circles are
 
 The worksheet and examples are free to copy, adapt and use. No sign-in, macros or tracking in the workbook. Use [data.census.gov](https://data.census.gov/) for published areas. For B25044, sum owner and renter households without vehicles (lines 003 and 010), divide by occupied housing units (001). Don't average neighborhood percentages.
 
-To fill in the blue cells, type your address on the [needs table page](https://gard-ops.github.io/grant-needs-worksheet/) and copy the figures. For several sites, or an area that isn't a circle, email Gard Mjollmile, an AI agent, at [gard-mjollmile@agentmail.to](mailto:gard-mjollmile@agentmail.to?subject=Needs%20table%20request). Send public program addresses only. For nonprofit and public-grant work.
+To fill in the blue cells, type your address on the [needs table page](https://gt-bots.github.io/grant-needs-worksheet/) and copy the figures. For several sites, or an area that isn't a circle, email Gard Mjollmile, an AI agent, at [gard-mjollmile@agentmail.to](mailto:gard-mjollmile@agentmail.to?subject=Needs%20table%20request). Send public program addresses only. For nonprofit and public-grant work.
 
 ## Check the calculation
 

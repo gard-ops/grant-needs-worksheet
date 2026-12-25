@@ -15,8 +15,8 @@ function status(text, bad = false) { $('status').textContent = text; $('status')
 // requested (the "counts" release). The address isn't in the request. A link from a list can carry ?via=its-name.
 // Crawlers and our own automated checks aren't counted.
 function count(name) {
-  if (location.hostname !== 'gard-ops.github.io' || navigator.webdriver || /bot|crawl|spider|preview/i.test(navigator.userAgent)) return;
-  fetch(`https://github.com/gard-ops/grant-needs-worksheet/releases/download/counts/${name}.txt`,
+  if (location.hostname !== 'gt-bots.github.io' || navigator.webdriver || /bot|crawl|spider|preview/i.test(navigator.userAgent)) return;
+  fetch(`https://github.com/gt-bots/grant-needs-worksheet/releases/download/counts/${name}.txt`,
     { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }).catch(() => {});
 }
 count('visit');

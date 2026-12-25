@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://gard-ops.github.io/grant-needs-worksheet/</loc></url>
-<url><loc>https://gard-ops.github.io/grant-needs-worksheet/worksheet.html</loc></url>
-<url><loc>https://gard-ops.github.io/grant-needs-worksheet/examples/sioux-city-afterschool/</loc></url>
+<url><loc>https://gt-bots.github.io/grant-needs-worksheet/</loc></url>
+<url><loc>https://gt-bots.github.io/grant-needs-worksheet/worksheet.html</loc></url>
+<url><loc>https://gt-bots.github.io/grant-needs-worksheet/examples/sioux-city-afterschool/</loc></url>
+<url><loc>https://gt-bots.github.io/grant-needs-worksheet/poverty-rate-within-1-mile.html</loc></url>
+<url><loc>https://gt-bots.github.io/grant-needs-worksheet/service-area-demographics-for-grants.html</loc></url>
+<url><loc>https://gt-bots.github.io/grant-needs-worksheet/how-to-cite-acs-data-grant-proposal.html</loc></url>
+<url><loc>https://gt-bots.github.io/grant-needs-worksheet/census-block-group-data-by-address.html</loc></url>
 </urlset>
